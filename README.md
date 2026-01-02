@@ -98,4 +98,4 @@ Este projeto é de código aberto e está sob a licença MIT. Sinta-se à vontad
 
 **Desenvolvido por [Erick Gomes]** - Projeto demonstrativo para portfólio.
 
-![Preview do projeto](public/eccomerce.png)
+![Preview do projeto](public/ecommerce.png)
